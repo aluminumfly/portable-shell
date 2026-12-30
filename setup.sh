@@ -3,6 +3,8 @@ mkdir -p /tmp/shell
 distros=(
     "arch"
     "ubuntu"
+    "debian"
+    "kali"
 )
 
 if (( $# != 1 )); then
