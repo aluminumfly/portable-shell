@@ -9,3 +9,11 @@ project is in a very early stage, currently built on sticks and stones (shellscr
 - persistent shell sessions
 - more distributions
 - customizable package lists
+
+Example usage:
+```
+chmod +x ./setup.sh
+chmod +x ./list.sh
+
+./setup.sh arch
+```
